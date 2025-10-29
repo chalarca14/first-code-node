@@ -1,0 +1,55 @@
+//crea una carpeta 
+mkdir name
+
+//crea un archivo
+touch name
+
+//listar
+ls
+
+//ruta
+cd 
+  .. atras
+  . aqui mismo
+  ./ dentro de 
+
+//borrar terminal
+clear
+
+//borrar archivo 
+rm 
+
+//borrar carpeta (directorios)
+rm -r
+
+git 
+
+git init // iniciar un repositorio (local)
+
+git add name or . (name = agregar un archivo y el "." agregar todo )
+
+git commit -m "label" //tomar y nombrar un screenshort
+
+git branch //crea una rama 
+
+git branch -m // renombra una rama 
+
+git checkout // moverse entre branchs (ramas)
+
+git remote origin add //conexion a repositorio ghithup
+
+git push -u origin (name_branck) //subir cambios
+
+git pull // descargar update del repositorio
+
+
+
+// node
+
+node init // iniciar proyecto node 
+npm i // instalar dependencias de produccion 
+npm i -d // instalar dependencia de desarrollo 
+npm run // ejecutar script 
+
+
+

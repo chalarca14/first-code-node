@@ -1,0 +1,24 @@
+{
+  "name": "first_code_node",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --watch ./main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalarca14/first_code_node.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chalarca14/first_code_node/issues"
+  },
+  "homepage": "https://github.com/chalarca14/first_code_node#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
